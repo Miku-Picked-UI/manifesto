@@ -157,6 +157,7 @@ m systemimage
 | Weather for the lockscreen clocks (Open-Meteo, no account) | Miku-Picked UI | Picked features → Lockscreen & wallpaper → Weather |
 | Per-app refresh rate, and a global cap (60 / 90 / 48 Hz) | Miku-Picked UI | Picked features → Display → Per-app refresh rate |
 | Per-app volume and separate app sound (play one app on another output) | Miku-Picked UI | Picked features → Sound → Per-app audio |
+| Dual speaker: use two speakers at once (including two Bluetooth speakers via dual-stream SBC split, or any pair of phone/Bluetooth/USB/wired/HDMI outputs) in Stereo (Left / Right) or Subwoofer + Mid-High (24 dB/oct Linkwitz-Riley crossover, 60–250 Hz), with role swap, per-speaker gain, millisecond delay sync and master AxionFx before the split | Miku-Picked UI | Picked features → Sound → Dual speaker |
 | Clipboard history with a QS tile | Miku-Picked UI | Picked features → Screenshots → Clipboard history |
 | Per-app firewall (block mobile data or all networks per app) and a hosts-based ad blocker | Miku-Picked UI | Picked features → Network & privacy → Network firewall, Ad blocker |
 | 5G off while the screen is off (LTE only), back on when it turns on | Miku-Picked UI | Picked features → Network & privacy → Save power with the screen off |
