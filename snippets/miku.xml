@@ -206,4 +206,7 @@
   <!-- OneUisland dynamic island (built by vendor/miku/oneuisland) -->
   <project path="vendor/miku/oneuisland/src" name="OneUisland" remote="oneuisland" revision="release-1.5.0" />
 
+  <!-- Prebuilt AGC 8.4 GCam default camera (Git LFS) -->
+  <project path="vendor/miku/gcam" name="vendor_miku_gcam" remote="miku" revision="picked-16" clone-depth="1" />
+
 </manifest>
